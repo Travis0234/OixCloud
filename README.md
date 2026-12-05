@@ -1,6 +1,6 @@
 # 🌐 OixCloud - 前 Dler Cloud 墙洞
 
-> **更新月日：1121**
+> **更新月日：1205**
 
 **[👉 点击此处：前往 OixCloud 官方注册地址](https://oixcloud.com/r/r5567c8a898546bbf)**
 
@@ -43,3 +43,5 @@
 3. 导入订阅链接，享受顶级专线体验！
 
 想要更稳的顶级专线，可以试试 [Nexitally 奶昔机场官网邀请入口](https://dub.sh/2T7RxaI)。
+
+> ☕ 如果这份内容对你有帮助，欢迎支持作者：USDT（TRON）`TQMFY25uEg9BRzAwT1sa5gYKwXNN9gUpA2`
