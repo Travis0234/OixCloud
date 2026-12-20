@@ -10,9 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** OixCloud
-* **官网：** [官网](https://oixcloud.com/r/r5567c8a898546bbf)
-* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/oixcloud)
-* **备用链接：** [备用链接](https://bit.ly/4zAoAeM)
+* **官网：** [注册OixCloud机场](https://oixcloud.com/r/r5567c8a898546bbf)
+* **邀请码：** [使用邀请码注册OixCloud机场](https://go.travisbreaker34.dpdns.org/oixcloud)
+* **备用链接：** [bit.ly/4zAoAeM](https://bit.ly/4zAoAeM)
 * **行业地位：** 前 **Dler Cloud 墙洞**，**前女友频道排行第一**。**Silver 以上套餐拥有专线接入**，采用**年付 + 限制年流量**的策略，价格很高，体验很好。**OpenClash 作者的推荐**（详见 OpenClash 设置-OixCloud）。
 * 🎁 最新优惠码与测速见博客评测：[OixCloud：前 Dler Cloud 墙洞](https://travisblog.qzz.io/article/oixcloud-review)
 
