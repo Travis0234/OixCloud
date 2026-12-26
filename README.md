@@ -1,6 +1,6 @@
 # 🌐 OixCloud - 前 Dler Cloud 墙洞
 
-> **更新月日：1219**
+> **更新月日：1226**
 
 **[👉 点击此处：前往 OixCloud 官方注册地址](https://oixcloud.com/r/r5567c8a898546bbf)**
 
